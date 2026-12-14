@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rojo build *)",
+      "Bash(rojo sourcemap *)",
+      "Bash(luau-lsp analyze *)",
+      "Bash(selene *)",
+      "Bash(stylua --check *)",
+      "PowerShell(rojo build *)",
+      "PowerShell(rojo sourcemap *)",
+      "PowerShell(luau-lsp analyze *)",
+      "PowerShell(selene *)",
+      "PowerShell(stylua --check *)",
+      "Read(~/.claude/plugins/cache/crusherfire/**)"
+    ]
+  }
+}

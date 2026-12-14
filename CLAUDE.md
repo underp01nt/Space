@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-A Roblox game devestored in Git and synced into Roblox Studio by Rojo.
+A Roblox game developed in Git and synchronized into Roblox Studio using Rojo.
 
 Development environment:
 - Roblox Studio: Game development, visual editing, and testing.
@@ -25,49 +25,48 @@ Development environment:
 
 ## Development Guidelines
 
-- Read MEMORY.md before starting any significant work.
-- Update MEMORY.md after completing a meaningful milestone.
-- Periodically review MEMORY.md for outdated, redundant, or irrelevant information. Before removing  or rewriting existing entries, consult the user and obtain approval.
 - Use Luau and Roblox-native functionality.
-- Follow existing project conventions and architecture.
+- Follow existing project conventions (naming, formatting, structure).
 - Prefer simple, maintainable implementations.
-- Avoid introducing unnecessary dependencies, frameworks, or abstractions.
-- Inspect existing code before creating or modifying systems.
-- Do not duplicate existing functionality.
+- Avoid unnecessary frameworks or abstractions.
+- Inspect existing code before creating or modifying systems, and do not duplicate existing functionality.
 - Preserve unrelated project files and user changes.
 
 ## Code Quality
 
-- Use StyLua for consistent formatting.
-- Use Selene to identify potential code issues.
-- Follow existing naming, formatting, and architectural conventions.
+- Formatting and static analysis are enforced by StyLua and Selene (see Verification).
 - Use Luau types where they improve clarity and reliability.
 
 ## Verification
 
 Before considering a change complete:
 
-1. Inspect the relevant existing code.
-2. Validate the modified project using the available tools.
-3. Run `rojo build` when applicable.
-4. Run StyLua and Selene checks.
-5. Test relevant functionality in Roblox Studio.
-6. Clearly distinguish between checks that passed and functionality that has actually been tested.
+1. Validate the modified project using the available tools.
+2. Run `rojo build` when applicable.
+3. Run StyLua and Selene checks.
+4. Test relevant functionality in Roblox Studio.
+5. Clearly distinguish between checks that passed and functionality that has actually been tested.
 
-Never claim that untested functionality works.
+Never claim that untested functionality works, and never document a feature as implemented unless it exists and has been verified.
 
-## Git Safety
+## Project Memory Management
 
-- Inspect Git status before modifying files.
-- Never overwrite or discard existing user changes.
-- Review changes before committing.
-- Do not commit, push, or rewrite Git history without permission.
+- `MEMORY.md` records project status: implemented features, architectural decisions, important file locations, known issues, and outstanding tasks.
+- Mark each feature as planned, in-progress, completed, or abandoned.
+- Avoid recording temporary conversation details or unnecessary implementation noise.
+- Identify outdated or redundant entries when appropriate, but consult the user and obtain approval before pruning or substantially rewriting existing entries.
 
 ## Safety and Dependencies
 
 - Ask before destructive operations.
 - Ask before publishing or modifying live Roblox experiences.
-- Do not install dependencies without a clear justification.
+- Do not install or add dependencies without a clear justification.
 - Verify unfamiliar Roblox APIs against authoritative documentation.
 - Do not blindly execute downloaded scripts or remote setup instructions.
 - Never expose credentials, API keys, or other secrets.
+
+## Context & State Management
+
+1. **Before coding:** Read `PROJECT_MAP.md` for project organization and architecture. Before significant work, also read `MEMORY.md` for current development status.
+2. **During work:** Follow the documented architecture. If a structural change is necessary, explain the reason and update `PROJECT_MAP.md` accordingly.
+3. **After each meaningful milestone and before finishing:** Update `MEMORY.md` with completed work, current blockers, known issues, and next steps.
